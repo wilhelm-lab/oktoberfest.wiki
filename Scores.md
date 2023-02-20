@@ -28,8 +28,6 @@ The list of scores described in the following are using for rescoring. The origi
 ### Prosit-related scores
 
 * **spectral_angle**: Normalized spectral contrast angle (SA) on all potential y- and b-ions
-* **delta_sa**: SA of top-scoring PSM (by SA) - SA of second-scoring PSM (by SA)
-* **collision_energy_aligned_normed**: collision energy after calibration divided by 100
 * **pred_seen_nonzero**: number of observed non-zero ions with non-zero predicted intensity 
 * **not_pred_seen**: number of observed non-zero ions not predicted
 * **not_pred_seen_b**: number of observed non-zero b-ions not predicted
@@ -79,9 +77,6 @@ The list of scores described in the following are using for rescoring. The origi
 * **relpred_pred_seen_zero_b2pred_nonZero_b**: (number of predicted and observed zero-intenstiy b-ions) / (number of b-ions with non-zero predicted intensity)
 * **relpred_pred_seen_zero_y2pred_nonZero_y**: (number of predicted and observed zero-intenstiy y-ions) / (number of y-ions with non-zero predicted intensity)
 * **relpred_pred_seen_zero2pred_nonZero_fragments**: (number of predicted and observed zero-intenstiy ions) / (number of ions with non-zero predicted intensity)
-* **RT**: retention time
-* **pred_RT**: predicted retention time
-* **iRT**: aligned predicted retetion time
 * **abs_rt_diff**: absolute difference between retention time and aligned predicted retetion time
 
 ### MS2PIP/MS2Rescore scores added
