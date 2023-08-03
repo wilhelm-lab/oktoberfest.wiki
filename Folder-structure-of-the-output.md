@@ -39,3 +39,4 @@ Depending on the task performed by Oktoberfest, a number of different output fol
 
 * **prosit_input.csv**: a tab-separated file with the information necessary for Prositd
 * **prosit_input_with_proteins.csv**: a tab-separated file with the information necessary for Prosit including the protein names
+* **peptides_spectral_library.csv|msp**: a comma-separated file or msp file containing the spectral library
