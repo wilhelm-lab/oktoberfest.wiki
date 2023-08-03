@@ -18,6 +18,11 @@ Depending on the task performed by Oktoberfest, a number of different output fol
 * **original.weights.csv**: a tab-separated file containing the feature weights (Andromeda)
 * **original.log**: a log file containing a copy of all messages that were printed to standard error for Andromeda
 
+## data
+* **<raw_file>.mzML.pred.hdf5**: a hdf5 file with meta data, raw intensities and mz values, and predicted intensities (for each raw file)
+
+# Rescoring and CollisionEnergyAlignment
+
 ## msms
 * **<raw_file>.prosit**:  a tab-separated file created after splitting msms.txt file (for each raw file)
 
@@ -26,14 +31,10 @@ Depending on the task performed by Oktoberfest, a number of different output fol
 
 ## data
 * **<raw_file>.mzML.hdf5**: a hdf5 file with meta data, raw intensities and mz values (for each raw file)
-* **<raw_file>.mzML.pred.hdf5**: a hdf5 file with meta data, raw intensities and mz values, and predicted intensities (for each raw file)
 
 # CollisionEnergyAlignment
 
 * **ce.txt**: one line with the best collision energy
-* **<raw_file>.prosit**:  a tab-separated file created after splitting msms.txt file (for each raw file)
-* **<raw_file>.mzML**: a mzML file generated from the raw file
-* **<raw_file.mzML>.hdf5**: a hdf5 file with meta data, raw intensities and mz values (for each raw file)
 
 # SpectralLibraryGeneration
 
