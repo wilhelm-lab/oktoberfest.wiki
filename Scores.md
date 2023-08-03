@@ -86,7 +86,8 @@ The list of scores described in the following are using for rescoring. The origi
 * **mse**: Mean square error
 * **cos**: Cosine similarity 
 * **std_abs_diff**: Standard deviation of the absolute differences
-* **abs_diff_Q3**: Quantile 3 of the absolute differences * ** abs_diff_Q2**: Quantile 2 of the absolute differences
+* **abs_diff_Q3**: Quantile 3 of the absolute differences
+* **abs_diff_Q2**: Quantile 2 of the absolute differences
 * **abs_diff_Q1**: Quantile 1 of the absolute differences
 * **min_abs_diff**: Minimum absolute difference
 * **max_abs_diff**: Maximum absolute difference
