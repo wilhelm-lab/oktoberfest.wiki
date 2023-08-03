@@ -22,7 +22,7 @@ Depending on the task performed by Oktoberfest, a number of different output fol
 * **<raw_file>.prosit**:  a tab-separated file created after splitting msms.txt file (for each raw file)
 
 ## mzML
-* **raw_file.mzML**: a mzML file generated from the raw file
+* **<raw_file>.mzML**: a mzML file generated from the raw file
 
 ## data
 * **<raw_file>.mzML.hdf5**: a hdf5 file with meta data, raw intensities and mz values (for each raw file)
