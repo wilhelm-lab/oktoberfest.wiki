@@ -25,8 +25,8 @@ Depending on the task performed by Oktoberfest, a number of different output fol
 * **raw_file.mzML**: a mzML file generated from the raw file
 
 ## data
-* **raw_file.mzML.hdf5**: a hdf5 file with meta data, raw intensities and mz values (for each raw file)
-* **raw_file.mzML.pred.hdf5**: a hdf5 file with meta data, raw intensities and mz values, and predicted intensities (for each raw file)
+* **<raw_file>.mzML.hdf5**: a hdf5 file with meta data, raw intensities and mz values (for each raw file)
+* **<raw_file>.mzML.pred.hdf5**: a hdf5 file with meta data, raw intensities and mz values, and predicted intensities (for each raw file)
 
 # CollisionEnergyAlignment
 
